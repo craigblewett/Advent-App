@@ -1,0 +1,85 @@
+.reflection-form-container {
+    margin-top: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    animation: fadeIn 0.5s ease-out;
+}
+
+.reflection-form-container h3 {
+    margin-top: 0;
+    color: var(--color-accent);
+    font-family: 'Cinzel', serif;
+}
+
+.reflection-prompt {
+    color: var(--color-text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+.reflection-form-container textarea {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(0, 0, 0, 0.2);
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    resize: vertical;
+    margin-bottom: 15px;
+}
+
+.reflection-form-container textarea:focus {
+    outline: none;
+    border-color: var(--color-accent);
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.reflection-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+}
+
+.reflection-actions .status-msg {
+    color: var(--color-accent);
+    font-size: 0.9rem;
+}
+
+.share-btn {
+    padding: 10px 20px;
+    background: linear-gradient(135deg, var(--color-accent), #b8860b);
+    color: #0b1026;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.share-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+}
+
+.share-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #555;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,153 @@
+.day-view-container {
+    padding: 20px;
+    width: 100%;
+    max-width: 800px;
+    /* Increased from 700px */
+    margin: 0 auto;
+    padding-bottom: 80px;
+    position: relative;
+    z-index: 1;
+}
+
+.day-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 10px;
+    /* Prevent buttons from touching text */
+}
+
+.day-header h1 {
+    font-size: 2rem;
+    /* Slightly smaller base size */
+    text-align: center;
+    flex: 1;
+    margin: 0;
+    color: var(--color-text-primary);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.6), 0 0 40px rgba(255, 255, 255, 0.2);
+    line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+    .day-view-container {
+        padding: 40px;
+    }
+
+    .day-header h1 {
+        font-size: 3rem;
+    }
+}
+
+.back-btn,
+.share-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--color-text-primary);
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.back-btn:hover,
+.share-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+.content-section {
+    margin-bottom: 30px;
+    background: rgba(11, 16, 38, 0.6);
+    /* Semi-transparent dark blue */
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--color-text-primary);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.content-section h3 {
+    margin-top: 0;
+    color: var(--color-accent);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.verse-text {
+    font-style: italic;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #e0e0e0;
+    font-family: 'Cinzel', serif;
+}
+
+.meditation-text {
+    line-height: 1.8;
+    white-space: pre-wrap;
+    font-size: 1.1rem;
+}
+
+.prayer-text {
+    font-weight: 500;
+    font-style: italic;
+    color: #d0d0d0;
+}
+
+.action-area {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.complete-btn {
+    background: linear-gradient(135deg, var(--color-accent), #b8860b);
+    color: #0b1026;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px var(--color-accent-glow);
+    font-family: 'Cinzel', serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.complete-btn:hover:not(:disabled) {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 40px var(--color-accent-glow);
+}
+
+.complete-btn:disabled {
+    background: #4cd964;
+    /* Keep green for completed state, or maybe gold? Let's stick to green for clarity or maybe a muted gold */
+    background: linear-gradient(135deg, #4cd964, #2e8b57);
+    color: white;
+    cursor: default;
+    box-shadow: 0 0 20px rgba(76, 217, 100, 0.4);
+}
+
+.loading,
+.error,
+.locked-view {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 1.5rem;
+    color: var(--color-text-secondary);
+}
+
+.locked-view h2 {
+    color: var(--color-text-primary);
+    font-size: 2rem;
+    margin-bottom: 20px;
+}

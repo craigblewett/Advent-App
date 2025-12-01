@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+:root {
+    font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+    font-weight: 400;
+
+    /* Cosmic Palette */
+    --color-bg-top: #0b1026;
+    --color-bg-bottom: #2b32b2;
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #a0a0a0;
+    --color-accent: #ffd700;
+    /* Gold for stars/highlights */
+    --color-accent-glow: rgba(255, 215, 0, 0.5);
+    --color-glass: rgba(255, 255, 255, 0.1);
+
+    color-scheme: dark;
+    color: var(--color-text-primary);
+    background-color: var(--color-bg-top);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+    /* background: linear-gradient(to bottom, var(--color-bg-top), var(--color-bg-bottom)); */
+    /* background-attachment: fixed; */
+    /* Handled by App component now */
+    background-color: var(--color-bg-top);
+    color: var(--color-text-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Centers children horizontally */
+    position: relative;
+    z-index: 1;
+    /* Ensure content is above stars */
+}
